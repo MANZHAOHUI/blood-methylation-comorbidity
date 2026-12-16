@@ -1,0 +1,176 @@
+==============================================
+Script: 58_spikein_detection_limits
+Start: 2026-12-15 06:59:07
+R    : R version 4.4.1 (2024-06-14 ucrt)  x86_64-w64-mingw32
+Working directory: C:/blood_methylation_rproject
+Library paths: C:/blood_methylation_rproject/renv/library/windows/R-4.4/x86_64-w64-mingw32
+Loaded packages that mask base functions (calling these function names unqualified reaches the wrong object):
+  package:graphics -> plot
+  package:methods -> body<-, kronecker
+==============================================
+
+=== 1. Inputs ===
+Table of step 46: 45 pairs; critical values and detection limits equal null mean + 1.645 and + 2.486 null SD
+Stored nulls reproduce the null mean and SD of all 45 pairs; null values per pair: 1000 x 40, 10000 x 5
+Stored effect vectors against the 45 observed concordances of step 46: largest absolute difference 4.30e-16
+Permuted cohorts, in order of processing: GSE84727=847, GSE80417=636, GSE338167=621, GSE111629=572, GSE198904=429, GSE87648=378, GSE273970=283, GSE112611=238, GSE144858=189
+Replicates per pair 500; strengths (multiples of the spike that places the concordance at the detection limit) 0, 0.5, 0.75, 1, 1.25; detection: permutation P < 0.05 against the stored null
+Detection rates expected under the normal approximation: 5.0%, 34.4%, 58.7%, 80.0%, 92.8%
+
+=== 2. Spike-in replicates, cohort by cohort ===
+==== GSE84727 (847 samples), permuted cohort of 1 pairs ====
+  M matrix 404159 x 847, loaded in 0.9 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 5.19e-15
+  lambda calibrated for 1 pairs on 10 reference null vectors in 0.2 min
+    first 5 replicates took 0.1 min; estimate for this cohort 8 min
+    replicate 100 / 500, elapsed 1.6 min
+    replicate 200 / 500, elapsed 3.1 min
+    replicate 300 / 500, elapsed 4.7 min
+    replicate 400 / 500, elapsed 6.3 min
+    replicate 500 / 500, elapsed 7.9 min
+  Replicates saved to replicates_GSE84727.rds. Elapsed in total: 9.0 min
+
+==== GSE80417 (636 samples), permuted cohort of 2 pairs ====
+  M matrix 417939 x 636, loaded in 0.8 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 6.22e-15
+  lambda calibrated for 2 pairs on 10 reference null vectors in 0.2 min
+    first 5 replicates took 0.1 min; estimate for this cohort 6 min
+    replicate 100 / 500, elapsed 1.5 min
+    replicate 200 / 500, elapsed 3.1 min
+    replicate 300 / 500, elapsed 4.7 min
+    replicate 400 / 500, elapsed 6.3 min
+    replicate 500 / 500, elapsed 8.0 min
+  Replicates saved to replicates_GSE80417.rds. Elapsed in total: 18.1 min
+
+==== GSE338167 (621 samples), permuted cohort of 3 pairs ====
+  M matrix 371448 x 621, loaded in 3.6 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 1.07e-14
+  lambda calibrated for 3 pairs on 10 reference null vectors in 0.2 min
+    first 5 replicates took 0.1 min; estimate for this cohort 9 min
+    replicate 100 / 500, elapsed 1.7 min
+    replicate 200 / 500, elapsed 3.5 min
+    replicate 300 / 500, elapsed 5.3 min
+    replicate 400 / 500, elapsed 7.0 min
+    replicate 500 / 500, elapsed 8.8 min
+  Replicates saved to replicates_GSE338167.rds. Elapsed in total: 30.7 min
+
+==== GSE111629 (572 samples), permuted cohort of 4 pairs ====
+  M matrix 406325 x 572, loaded in 1.1 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 1.19e-14
+  lambda calibrated for 4 pairs on 10 reference null vectors in 0.3 min
+    first 5 replicates took 0.1 min; estimate for this cohort 10 min
+    replicate 100 / 500, elapsed 2.3 min
+    replicate 200 / 500, elapsed 4.7 min
+    replicate 300 / 500, elapsed 6.8 min
+    replicate 400 / 500, elapsed 9.1 min
+    replicate 500 / 500, elapsed 11.2 min
+  Replicates saved to replicates_GSE111629.rds. Elapsed in total: 43.5 min
+
+==== GSE198904 (429 samples), permuted cohort of 5 pairs ====
+  M matrix 371956 x 429, loaded in 1.0 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 9.49e-15
+  lambda calibrated for 5 pairs on 10 reference null vectors in 0.3 min
+    first 5 replicates took 0.1 min; estimate for this cohort 10 min
+    replicate 100 / 500, elapsed 2.0 min
+    replicate 200 / 500, elapsed 4.2 min
+    replicate 300 / 500, elapsed 6.2 min
+    replicate 400 / 500, elapsed 8.0 min
+    replicate 500 / 500, elapsed 10.2 min
+  Replicates saved to replicates_GSE198904.rds. Elapsed in total: 55.0 min
+
+==== GSE87648 (378 samples), permuted cohort of 6 pairs ====
+  M matrix 406653 x 378, loaded in 1.8 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 3.83e-15
+  lambda calibrated for 6 pairs on 10 reference null vectors in 0.4 min
+    first 5 replicates took 0.1 min; estimate for this cohort 12 min
+    replicate 100 / 500, elapsed 2.4 min
+    replicate 200 / 500, elapsed 4.7 min
+    replicate 300 / 500, elapsed 7.1 min
+    replicate 400 / 500, elapsed 9.5 min
+    replicate 500 / 500, elapsed 12.1 min
+  Replicates saved to replicates_GSE87648.rds. Elapsed in total: 69.3 min
+
+==== GSE273970 (283 samples), permuted cohort of 7 pairs ====
+  M matrix 390523 x 283, loaded in 0.5 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 1.67e-14
+  lambda calibrated for 7 pairs on 10 reference null vectors in 0.5 min
+    first 5 replicates took 0.2 min; estimate for this cohort 18 min
+    replicate 100 / 500, elapsed 2.7 min
+    replicate 200 / 500, elapsed 5.0 min
+    replicate 300 / 500, elapsed 7.5 min
+    replicate 400 / 500, elapsed 10.0 min
+    replicate 500 / 500, elapsed 12.8 min
+  Replicates saved to replicates_GSE273970.rds. Elapsed in total: 83.1 min
+
+==== GSE112611 (238 samples), permuted cohort of 8 pairs ====
+  M matrix 289139 x 238, loaded in 0.5 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 1.31e-14
+  lambda calibrated for 8 pairs on 10 reference null vectors in 0.4 min
+    first 5 replicates took 0.1 min; estimate for this cohort 12 min
+    replicate 100 / 500, elapsed 2.2 min
+    replicate 200 / 500, elapsed 4.4 min
+    replicate 300 / 500, elapsed 6.7 min
+    replicate 400 / 500, elapsed 9.0 min
+    replicate 500 / 500, elapsed 11.3 min
+  Replicates saved to replicates_GSE112611.rds. Elapsed in total: 95.4 min
+
+==== GSE144858 (189 samples), permuted cohort of 9 pairs ====
+  M matrix 389403 x 189, loaded in 0.2 min
+  Recomputed coefficients against the stored limma results: r = 1.00000000, largest absolute difference 2.22e-15
+  lambda calibrated for 9 pairs on 10 reference null vectors in 0.5 min
+    first 5 replicates took 0.2 min; estimate for this cohort 15 min
+    replicate 100 / 500, elapsed 3.4 min
+    replicate 200 / 500, elapsed 6.5 min
+    replicate 300 / 500, elapsed 9.7 min
+    replicate 400 / 500, elapsed 13.1 min
+    replicate 500 / 500, elapsed 16.0 min
+  Replicates saved to replicates_GSE144858.rds. Elapsed in total: 112.2 min
+
+Cohorts computed in this run: 9; reused from saved replicates: 0
+
+=== 3. Detection rates ===
+  Detection rate by strength, pooled over pairs (500 replicates per pair):
+    pairs    strength  expected   observed   range across pairs
+    all 45   0         5.0%       5.3%       3.4% to 8.2%
+    all 45   0.5       34.4%      35.6%      29.4% to 41.2%
+    all 45   0.75      58.7%      59.0%      53.2% to 64.8%
+    all 45   1         80.0%      79.4%      72.4% to 85.6%
+    all 45   1.25      92.8%      92.0%      88.0% to 95.8%
+    cross 40 0         5.0%       5.2%       3.4% to 8.2%
+    cross 40 0.5       34.4%      35.6%      29.4% to 41.2%
+    cross 40 0.75      58.7%      58.8%      53.2% to 64.8%
+    cross 40 1         80.0%      79.4%      72.4% to 85.6%
+    cross 40 1.25      92.8%      91.9%      88.0% to 95.8%
+    within 5 0         5.0%       5.4%       4.0% to 6.2%
+    within 5 0.5       34.4%      35.7%      31.8% to 38.4%
+    within 5 0.75      58.7%      60.5%      59.0% to 61.0%
+    within 5 1         80.0%      79.6%      76.6% to 81.4%
+    within 5 1.25      92.8%      92.8%      92.2% to 93.4%
+
+  Type I error (no spike): 5.3% pooled, 3.4% to 8.2% across the 45 pairs; nominal 5.0%
+  Power at the detection limit: 79.4% pooled, 72.4% to 85.6% across the 45 pairs (interquartile range 78.0% to 81.2%); nominal 80.0%
+  Power at the detection limit, 40 cross-disease pairs: 79.4% pooled, 72.4% to 85.6%
+  Mean concordance of the replicates at strength 1 minus the detection limit, in null SD: median +0.011, range -0.113 to +0.104
+  Null SD of the replicates relative to the stored null SD: 0.932 to 1.096 (median 1.013)
+  Empirical detection limit (concordance at which 80.0% of the replicates were detected) relative to the limit of step 46: median 1.015, range 0.963 to 1.095 (45 pairs)
+  Cross-disease detection limits: step 46 0.0129 to 0.1087 (median 0.0501); empirical 0.0130 to 0.1103 (median 0.0517)
+
+=== 4. Figure ===
+  [figure] fig55_spikein_detection_limits  7.2x3.7 in @600 dpi  png 389.2 KB
+
+Tables written to C:/blood_methylation_project/output/58_spikein
+
+==============================================
+Status: completed normally
+End: 2026-12-15 08:51:50   elapsed 112.7 min
+Warnings: none
+Versions of key packages:
+  EpiDISH  2.22.0
+  minfi  1.52.1
+  limma  3.62.2
+  data.table  1.18.6.1
+  EpiSmokEr  0.1.0
+  dnaMethyAge  0.2.0
+  maxprobes  not installed
+  IlluminaHumanMethylation450kanno.ilmn12.hg19  0.6.1
+==============================================

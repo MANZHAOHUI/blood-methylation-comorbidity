@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the archived release."
 type: software
-title: "blood-methylation-comorbidity: analysis code, run logs and figure source data for a benchmarked comparison of blood DNA methylation across five common disorders"
-abstract: "R scripts, run logs and figure source data of a study that compares genome-wide case-control effects of peripheral-blood DNA methylation between Parkinson's disease, schizophrenia, Alzheimer's disease, major depressive disorder and inflammatory bowel disease in ten public cohorts, with within-disease replication, permutation nulls and detection limits for every comparison."
+title: "blood-methylation-comorbidity: calibrated concordance analysis for cross-disorder comparison of blood DNA methylation (R functions, analysis code, run logs and figure source data)"
+abstract: "R functions for calibrated concordance analysis (genome-wide concordance of case-control effect vectors with a structure-preserving permutation null, a critical value, a detection limit and a spike-in check), together with the scripts, run logs and figure source data of a study that applies the framework to peripheral-blood DNA methylation in Parkinson's disease, schizophrenia, Alzheimer's disease, major depressive disorder and inflammatory bowel disease in ten public cohorts."
 authors:
   - family-names: Man
     given-names: Zhaohui
     orcid: "https://orcid.org/0000-0003-2537-1425"
     affiliation: "CapitalBio Technology Co., Ltd."
-version: "1.0.0"
+version: "1.1.0"
 license: MIT
 repository-code: "https://github.com/MANZHAOHUI/blood-methylation-comorbidity"
 keywords:
@@ -18,3 +18,5 @@ keywords:
   - cross-disorder comparison
   - permutation test
   - reproducibility
+  - detection limit
+  - spike-in validation
